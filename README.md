@@ -12,7 +12,6 @@ A Python + Streamlit application that schedules electric bus charging across sta
 ```bash
 # Clone the repo
 git clone <your-repo-url>
-cd assignment1
 
 # Install dependencies
 pip install -r requirements.txt
