@@ -42,7 +42,7 @@ python -X utf8 validate.py
 ```
 
 ### Hosted Version
-[Streamlit Community Cloud link — add after deployment]
+https://bus-charging-scheduler-tqf3vztffx2hft6sdvaljg.streamlit.app/
 
 ---
 
